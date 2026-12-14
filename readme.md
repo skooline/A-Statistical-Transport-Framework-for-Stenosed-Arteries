@@ -103,17 +103,3 @@ This framework extends and critically examines the phenomenological logistic pla
 * N. Pochai, *"Mathematical Modeling of One-Dimensional Hemodynamics in Geometrically Tapered Arteries: A Computational Framework for Evaluating Time-Dependent Plaque Resistance Dissipations"*, Mathematics **14** (2026), 4238. DOI: [10.3390/math14224238](https://doi.org/10.3390/math14224238)
 
 ---
-
-## Citation
-
-If you use this theoretical framework or benchmark code in your research, please cite:
-
-```bibtex
-@unpublished{pinmook2026geometry,
-  author = {Pinmook, Chewin},
-  title  = {Geometry-Induced Deviations from Sigmoidal Pharmacodynamics: A Statistical Transport Framework for Stenosed Arteries},
-  year   = {2026},
-  month  = {December},
-  note   = {Research manuscript}
-}
-```
